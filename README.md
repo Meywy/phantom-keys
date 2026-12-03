@@ -1,0 +1,2 @@
+- random macro for roblox minigame Super Power Training Simulator, so i can afk jump and speed
+- made in C to practice C dev, even thought it couldve been made using sum other stuff or written way more easily in diff language
