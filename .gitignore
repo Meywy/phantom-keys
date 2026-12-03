@@ -1,0 +1,9 @@
+# build artifacts
+*.o
+phantom-keys
+result
+result-*
+
+# clangd / bear
+.cache/
+compile_commands.json
